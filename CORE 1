@@ -1,0 +1,1413 @@
+KIDXB2-DATA-CORE-1(config)# sh running-config
+Current configuration:
+!
+!Version ArubaOS-CX LL.10.12.0006
+!export-password: default
+hostname KIDXB2-DATA-CORE-1
+user admin group administrators password ciphertext AQBapZSCN56NIXFka1LqYQs+rgp4cjODidmJsyT6Oil4qTWaYgAAAECev8x2DNW1bj5KcSj9SNqViE3KBi5RqPrV+wST0QNFShGkJatGTTNd0I50GOCk82GhYwlGkdScQwUizAaRUS+QvKdglbIC7uWLFEpiYMA5Mv3saN0TMc7orc7cUOovQejb
+router vrrp enable
+vrf KEEPALIVE
+ntp server 10.170.145.2
+ntp server pool.ntp.org minpoll 4 maxpoll 4 iburst
+ntp enable
+!
+!
+!
+!
+!
+!
+ssh server vrf mgmt
+vlan 1
+vlan 2
+    name PABX-ELAN
+vlan 4
+    name EPG
+vlan 5
+    name HSIA
+vlan 6
+    name VingCard
+vlan 7
+    name Wireless-Mgmt
+vlan 8
+    name Brunello Wireless
+vlan 9
+    name Wireless-Guest
+vlan 10
+    name Beach Bar Wireless
+vlan 11
+    name Keywest
+vlan 12
+    name meeting-Rooms
+vlan 13
+    name Wireless-Mgmt01
+vlan 20
+vlan 75
+    name ip-tv
+vlan 77
+    name Conference
+vlan 78
+    name Special Events
+vlan 80
+    name EB-ADMIN
+vlan 81
+    name EB-GUEST
+vlan 82
+    name EB-POS
+vlan 105
+    name KIDXB2_BACKUP1
+vlan 106
+    name KIDXB2_ARCHIVE1
+vlan 111
+    name KIDXB2_DB1
+vlan 112
+    name KIDXB2_DB2
+vlan 113
+    name KIDXB2_DB3
+vlan 119
+    name KIDXB2_ISCSI1
+vlan 121
+    name KIDXB2_APPS1
+vlan 122
+    name KIDXB2_APPS2
+vlan 123
+    name KIDXB2_APPS3
+vlan 124
+    name KIDXB2_APPS4
+vlan 131
+vlan 132
+    name KRDXB2_DMZ2
+vlan 133-134
+vlan 141
+    name KIDXB2_STAFF1
+vlan 143
+    name KIDXB2_STAFF3
+vlan 148
+    name KIDXB_EXTSTAFF1
+vlan 149
+    name KIDXB2_WSTAFF1
+vlan 151
+    name KIDXB2_MGMT1
+vlan 152
+    name KIDXB2_MGMT2
+vlan 155
+    name KIDXB2_PRINT1
+vlan 159
+    name KRDXB_VMGMT
+vlan 161
+    name KIDXB2_VOICE1
+vlan 162
+    name KIDXB2_VOICE2
+vlan 163
+    name KRDXB2_VOICE3
+vlan 164
+    name KIDXB2_VOICE4
+vlan 180
+    name KIDXB2_MUVPNSTAFF
+vlan 181
+    name KIDXB2_MUVPNIT
+vlan 189
+    name KIDXB2_TRANSIT1
+vlan 201
+    name KIDXB2_POS1
+vlan 202
+    name NEW-POS
+vlan 204
+    name WPOS
+vlan 205
+    name KIDXB2_CCPAY1
+vlan 206
+    name KRDXB2_CCPAY2
+vlan 211
+    name KIDXB2_MINIBAR1
+vlan 215
+    name KIDXB2_AV1
+vlan 221
+    name KIDXB2_CCTV1
+vlan 222
+    name KIDXB2_CCTV2
+vlan 225
+    name KRDXB2_IPTV1
+    ip igmp snooping enable
+vlan 226
+    name KRDXB2_IPTV2
+    ip igmp snooping enable
+vlan 227
+    name Chromecast
+vlan 228
+    name Chromecast-device
+vlan 231
+    name KIDXB2_LIGHT1
+vlan 235
+    name KIDXB2_ROOMCTRL1
+vlan 400
+vlan 999
+    name IPTV_NEW_KEMPINSKI
+vlan 1001
+    name APT001
+vlan 1002
+    name APT002
+vlan 1003
+    name APT003
+vlan 1004
+    name APT004
+vlan 1005
+    name APT005
+vlan 1006
+    name APT006
+vlan 1007
+    name APT007
+vlan 1008
+    name APT008
+vlan 1009
+    name APT009
+vlan 1010
+    name APT010
+vlan 1011
+    name APT011
+vlan 1012
+    name APT012
+vlan 1013
+    name APT013
+vlan 1014
+    name APT014
+vlan 1015
+    name APT015
+vlan 1016
+    name APT016
+vlan 1017
+    name APT017
+vlan 1018
+    name APT018
+vlan 1019
+    name APT019
+vlan 1020
+    name APT020
+vlan 1021
+    name APT021
+vlan 1022
+    name APT022
+vlan 1023
+    name APT023
+vlan 1024
+    name APT024
+vlan 1025
+    name APT025
+vlan 1026
+    name APT026
+vlan 1027
+    name APT027
+vlan 1028
+    name APT028
+vlan 1029
+    name APT029
+vlan 1030
+    name APT030
+vlan 1031
+    name APT031
+vlan 1032
+    name APT032
+vlan 1101
+    name APT101
+vlan 1102
+    name APT102
+vlan 1103
+    name APT103
+vlan 1104
+    name APT104
+vlan 1105
+    name APT105
+vlan 1106
+    name APT106
+vlan 1107
+    name APT107
+vlan 1108
+    name APT108
+vlan 1109
+    name APT109
+vlan 1110
+    name APT110
+vlan 1111
+    name APT111
+vlan 1112
+    name APT112
+vlan 1113
+    name APT113
+vlan 1114
+    name APT114
+vlan 1115
+    name APT115
+vlan 1116
+    name APT116
+vlan 1117
+    name APT117
+vlan 1118
+    name APT118
+vlan 1119
+    name APT119
+vlan 1120
+    name APT120
+vlan 1121
+    name APT121
+vlan 1122
+    name APT122
+vlan 1123
+    name APT123
+vlan 1124
+    name APT124
+vlan 1125
+    name APT125
+vlan 1126
+    name APT126
+vlan 1127
+    name APT127
+vlan 1128
+    name APT128
+vlan 1129
+    name APT129
+vlan 1130
+    name APT130
+vlan 1131
+    name APT131
+vlan 1132
+    name APT132
+vlan 1133
+    name APT133
+vlan 1134
+    name APT134
+vlan 1135
+    name APT135
+vlan 1136
+    name APT136
+vlan 1137
+    name APT137
+vlan 1201
+    name APT201
+vlan 1202
+    name APT202
+vlan 1203
+    name APT203
+vlan 1204
+    name APT204
+vlan 1205
+    name APT205
+vlan 1206
+    name APT206
+vlan 1207
+    name APT207
+vlan 1208
+    name APT208
+vlan 1209
+    name APT209
+vlan 1210
+    name APT210
+vlan 1211
+    name APT211
+vlan 1212
+    name APT212
+vlan 1213
+    name APT213
+vlan 1214
+    name APT214
+vlan 1215
+    name APT215
+vlan 1216
+    name APT216
+vlan 1217
+    name APT217
+vlan 1218
+    name APT218
+vlan 1219
+    name APT219
+vlan 1220
+    name APT220
+vlan 1221
+    name APT221
+vlan 1222
+    name APT222
+vlan 1223
+    name APT223
+vlan 1224
+    name APT224
+vlan 1225
+    name APT225
+vlan 1226
+    name APT226
+vlan 1227
+    name APT227
+vlan 1228
+    name APT228
+vlan 1229
+    name APT229
+vlan 1230
+    name APT230
+vlan 1231
+    name APT231
+vlan 1232
+    name APT232
+vlan 1233
+    name APT233
+vlan 1234
+    name APT234
+vlan 1235
+    name APT235
+vlan 1236
+    name APT236
+vlan 1237
+    name APT237
+vlan 1238
+    name APT238
+vlan 1239
+    name APT239
+vlan 1240
+    name APT240
+vlan 1301
+    name APT301
+vlan 1302
+    name APT302
+vlan 1303
+    name APT303
+vlan 1304
+    name APT304
+vlan 1305
+    name APT305
+vlan 1306
+    name APT306
+vlan 1307
+    name APT307
+vlan 1308
+    name APT308
+vlan 1309
+    name APT309
+vlan 1310
+    name APT310
+vlan 1311
+    name APT311
+vlan 1312
+    name APT312
+vlan 1313
+    name APT313
+vlan 1314
+    name APT314
+vlan 1315
+    name APT315
+vlan 1316
+    name APT316
+vlan 1317
+    name APT317
+vlan 1318
+    name APT318
+vlan 1319
+    name APT319
+vlan 1320
+    name APT320
+vlan 1321
+    name APT321
+vlan 1322
+    name APT322
+vlan 1323
+    name APT323
+vlan 1324
+    name APT324
+vlan 1325
+    name APT325
+vlan 1326
+    name APT326
+vlan 1327
+    name APT327
+vlan 1328
+    name APT328
+vlan 1329
+    name APT329
+vlan 1330
+    name APT330
+vlan 1401
+    name APT401
+vlan 1402
+    name APT402
+vlan 1403
+    name APT403
+vlan 1404
+    name APT404
+vlan 1405
+    name APT405
+vlan 1406
+    name APT406
+vlan 1407
+    name APT407
+vlan 1408
+    name APT408
+vlan 1409
+    name APT409
+vlan 1410
+    name APT410
+vlan 1411
+    name APT411
+vlan 1412
+    name APT412
+vlan 1413
+    name APT413
+vlan 1414
+    name APT414
+vlan 1415
+    name APT415
+vlan 1416
+    name APT416
+vlan 1417
+    name APT417
+vlan 1418
+    name APT418
+vlan 1419
+    name APT419
+vlan 1420
+    name APT420
+vlan 1421
+    name APT421
+vlan 1422
+    name APT422
+vlan 1423
+    name APT423
+vlan 1424
+    name APT424
+vlan 1425
+    name APT425
+vlan 1426
+    name APT426
+vlan 1427
+    name APT427
+vlan 1428
+    name APT428
+vlan 1429
+    name APT429
+vlan 1430
+    name APT430
+vlan 1431
+    name APT431
+vlan 1432
+    name APT432
+vlan 1433
+    name APT433
+vlan 1434
+    name APT434
+vlan 1435
+    name APT435
+vlan 1501
+    name APT501
+vlan 1502
+    name APT502
+vlan 1503
+    name APT503
+vlan 1504
+    name APT504
+vlan 1505
+    name APT505
+vlan 1506
+    name APT506
+vlan 1507
+    name APT507
+vlan 1508
+    name APT508
+vlan 1509
+    name APT509
+vlan 1510
+    name APT510
+vlan 1511
+    name APT511
+vlan 1512
+    name APT512
+vlan 1513
+    name APT513
+vlan 1514
+    name APT514
+vlan 1515
+    name APT515
+vlan 1516
+    name APT516
+vlan 1517
+    name APT517
+vlan 1518
+    name APT518
+vlan 1519
+    name APT519
+vlan 1520
+    name APT520
+vlan 1521
+    name APT521
+vlan 1522
+    name APT522
+vlan 1523
+    name APT523
+vlan 1524
+    name APT524
+vlan 1525
+    name APT525
+vlan 1526
+    name APT526
+vlan 1527
+    name APT527
+vlan 1528
+    name APT528
+vlan 1529
+    name APT529
+vlan 1530
+    name APT530
+vlan 1531
+    name APT531
+vlan 1601
+    name APT601
+vlan 1602
+    name APT602
+vlan 1603
+    name APT603
+vlan 1604
+    name APT604
+vlan 1605
+    name APT605
+vlan 1606
+    name APT606
+vlan 1607
+    name APT607
+vlan 1608
+    name APT608
+vlan 1609
+    name APT609
+vlan 1610
+    name APT610
+vlan 1611
+    name APT611
+vlan 1612
+    name APT612
+vlan 1613
+    name APT613
+vlan 1614
+    name APT614
+vlan 1615
+    name APT615
+vlan 1616
+    name APT616
+vlan 1617
+    name APT617
+vlan 1618
+    name APT618
+vlan 1619
+    name APT619
+vlan 1620
+    name APT620
+vlan 1621
+    name APT621
+vlan 1622
+    name APT622
+vlan 1623
+    name APT623
+vlan 1624
+    name APT624
+vlan 1701
+    name APT701
+vlan 1702
+    name APT702
+vlan 1801
+    name APT801
+vlan 1901
+    name Villa01
+vlan 1902
+    name Villa02
+vlan 1903
+    name Villa03
+vlan 1904
+    name Villa04
+vlan 1905
+    name Villa05
+vlan 1906
+    name Villa06
+vlan 1907
+    name Villa07
+vlan 1908
+    name Villa08
+vlan 1909
+    name Villa09
+vlan 1910
+    name Villa10
+vlan 1911
+    name Villa11
+vlan 1912
+    name Villa12
+vlan 2500
+    name UPLINK-TO-NEW-KEMPENISKI
+    ip igmp snooping enable
+vlan 4000
+    name IST-Keepalive
+spanning-tree
+interface mgmt
+    no shutdown
+    ip dhcp
+interface lag 2 multi-chassis
+    description Server-Farm-SW
+    no shutdown
+    no routing
+    vlan trunk native 1
+    vlan trunk allowed 2,4-13,75,77-78,80-82,105-106,111-113,119,121-124,131-134,141,143,148-149,151-152,155,159,161-163,180-181,189,201-202,204-206,211,215,221-222,225-228,231,235,1001-1032,1101-1137,1201-1240,1301-1330,1401-1435,1501-1531,1601-1624,1701-1702,1801,1901-1912,2500
+    lacp mode active
+interface lag 3 multi-chassis static
+    description G.F-Block-A
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 5,141,152,155,202,225-226,228,235,1001-1007,1027-1032
+interface lag 4 multi-chassis static
+    description G.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 4-5,7-13,75,122,141,149,152,155,163,201-202,205,221,225-226,228,235,1008-1009,1023-1026
+interface lag 5 multi-chassis static
+    description G.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 4,7,75,141,152,155,201-202,221-222,225-226,228,235,1010-1022
+interface lag 6 multi-chassis static
+    description 1st.F-Block-A
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 4,7,13,77,112,141,152,155,202,225-226,228,1101-1107,1131-1137
+interface lag 7 multi-chassis static
+    description 1st.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 4,77,141,152,155,201-202,205,225-226,228,235,1108-1112,1127-1130
+interface lag 8 multi-chassis static
+    description 1st.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,75,121-123,141,148,152,155,163,201,205,225-226,228,235,1113-1126
+interface lag 9 multi-chassis static
+    description 2nd.F-Block-A
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 141,152,155,225-226,228,1201-1207,1234-1240
+interface lag 10 multi-chassis static
+    description 2nd.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,13,141,152,201-202,205,225-226,228,1208-1212,1228-1233
+interface lag 11 multi-chassis static
+    description 2nd.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 123,141,152,155,225-226,228,1213-1227
+interface lag 12 multi-chassis static
+    description 3rd.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1301-1311,1323-1330
+interface lag 13 multi-chassis static
+    description 3rd.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1307-1311,1323-1325
+interface lag 14 multi-chassis static
+    description 3rd.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1312-1322
+interface lag 15 multi-chassis static
+    description 4th.F-Block-A
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 141,152,225-226,228,1401-1406,1430-1435
+interface lag 16 multi-chassis static
+    description 4th.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1407-1411,1424-1429
+interface lag 17 multi-chassis static
+    description 4th.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1412-1423
+interface lag 18 multi-chassis static
+    description 5th.F-Block-A
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1501-1505,1527-1531
+interface lag 19 multi-chassis static
+    description 5th.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 141,152,225-226,228,1506-1510,1521-1526
+interface lag 20 multi-chassis static
+    description 5th.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,122,152,225-226,228,1511-1520
+interface lag 21 multi-chassis static
+    description 6th.F-Block-A
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,122,152,225-226,228,1601-1605,1622-1624
+interface lag 22 multi-chassis static
+    description 6th.F-Block-B
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 4,7,13,75,121-123,141,152,155,163,201-202,204-205,222,225-226,228,999,1606-1610,1619-1621
+interface lag 23 multi-chassis static
+    description 6th.F-Block-C
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,122,141,152,155,205,225-226,228,1611-1618
+interface lag 24 multi-chassis static
+    description 6th.F-Block-B-ROOf
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 4,7,122,141,148,152,155,201,205,225-226,228,1701-1702,1801
+interface lag 25 multi-chassis static
+    description Villa-01
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,122,152,225-226,228,1901
+interface lag 26 multi-chassis static
+    description Villa-02
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1902
+interface lag 27 multi-chassis static
+    description Villa-03
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1903
+interface lag 28 multi-chassis static
+    description Villa-04
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1904
+interface lag 29 multi-chassis static
+    description Villa-05
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1905
+interface lag 30 multi-chassis static
+    description Villa-06
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1906
+interface lag 31 multi-chassis static
+    description Villa-07
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1907
+interface lag 32 multi-chassis static
+    description Villa-08
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1908
+interface lag 33 multi-chassis static
+    description Villa-09
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 13,152,225-226,228,1909
+interface lag 34 multi-chassis static
+    description Villa-10
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 78,152,201,225-226,228,1910
+interface lag 35 multi-chassis static
+    description Villa-11
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1911
+interface lag 36 multi-chassis static
+    description Villa-12
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 152,225-226,228,1912
+interface lag 37 multi-chassis static
+    description BEACH-RESTAURANT
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed 7,9,13,80-82,141,148,152,155,163,201-202,215,221,225-226,228,235,1122,1606
+interface lag 41 multi-chassis
+    description Server-Farm-2
+    no shutdown
+    no routing
+    vlan trunk native 1
+    vlan trunk allowed 2,4-13,75,77-78,80-82,105-106,111-113,119,121-124,131-134,141,143,148-149,151-152,155,159,161-164,180-181,189,201-202,204-206,211,215,221-222,225-226,228,231,235,999,1001-1032,1101-1137,1201-1240,1301-1330,1401-1435,1501-1531,1601-1624,1701-1702,1801,1901-1912,2500
+    lacp mode active
+interface lag 51 multi-chassis
+    description PORT-1/48
+    no shutdown
+    no routing
+    vlan trunk native 141
+    vlan trunk allowed all
+    lacp mode active
+interface lag 60 multi-chassis
+    description VM-MGMT-Host (migrated from legacy MLT60 / 2-19,2-20)
+    no shutdown
+    no routing
+    vlan trunk native 1
+    vlan trunk allowed all
+    lacp mode active
+interface lag 256
+    no shutdown
+    no routing
+    vlan trunk native 1 tag
+    vlan trunk allowed all
+interface 1/1/1
+    no shutdown
+    lag 3
+interface 1/1/2
+    no shutdown
+    lag 4
+interface 1/1/3
+    no shutdown
+    lag 5
+interface 1/1/4
+    no shutdown
+    lag 6
+interface 1/1/5
+    no shutdown
+    lag 7
+interface 1/1/6
+    no shutdown
+    lag 8
+interface 1/1/7
+    no shutdown
+    lag 9
+interface 1/1/8
+    no shutdown
+    lag 10
+interface 1/1/9
+    no shutdown
+    lag 11
+interface 1/1/10
+    no shutdown
+    lag 12
+interface 1/1/11
+    no shutdown
+    lag 13
+interface 1/1/12
+    no shutdown
+    lag 14
+interface 1/1/13
+    no shutdown
+    lag 15
+interface 1/1/14
+    no shutdown
+    lag 16
+interface 1/1/15
+    no shutdown
+    lag 17
+interface 1/1/16
+    no shutdown
+    lag 18
+interface 1/1/17
+    no shutdown
+    lag 19
+interface 1/1/18
+    no shutdown
+    lag 20
+interface 1/1/19
+    no shutdown
+    lag 21
+interface 1/1/20
+    no shutdown
+    lag 22
+interface 1/1/21
+    no shutdown
+    lag 23
+interface 1/1/22
+    no shutdown
+    lag 24
+interface 1/1/23
+    no shutdown
+    lag 25
+interface 1/1/24
+    no shutdown
+    lag 26
+interface 1/1/25
+    no shutdown
+    lag 27
+interface 1/1/26
+    no shutdown
+    lag 28
+interface 1/1/27
+    no shutdown
+    lag 29
+interface 1/1/28
+    no shutdown
+    lag 30
+interface 1/1/29
+    no shutdown
+    lag 31
+interface 1/1/30
+    no shutdown
+    lag 32
+interface 1/1/31
+    no shutdown
+    lag 33
+interface 1/1/32
+    no shutdown
+    lag 34
+interface 1/1/33
+    no shutdown
+    lag 35
+interface 1/1/34
+    no shutdown
+    lag 36
+interface 1/1/35
+    no shutdown
+    lag 37
+interface 1/1/36
+    no shutdown
+    lag 41
+interface 1/1/37
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed all
+interface 1/1/38
+    description Uplink to e& IPTV
+    no shutdown
+    ip address 10.11.102.194/30
+    ip pim-sparse enable
+interface 1/1/39
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed all
+interface 1/1/40
+    no shutdown
+    no routing
+    vlan trunk native 152
+    vlan trunk allowed all
+interface 1/1/41
+    no shutdown
+    lag 41
+interface 1/1/42
+    no shutdown
+    lag 41
+interface 1/1/43
+    no shutdown
+    lag 60
+interface 1/1/44
+    no shutdown
+    lag 60
+interface 1/1/45
+    no shutdown
+    lag 2
+interface 1/1/46
+    no shutdown
+    lag 2
+interface 1/1/47
+    no shutdown
+interface 1/1/48
+    description VSX-KeepAlive-Link
+    no shutdown
+    vrf attach KEEPALIVE
+    ip address 50.1.1.2/30
+interface 1/1/49
+    no shutdown
+    lag 256
+interface 1/1/50
+    no shutdown
+    lag 256
+interface 1/1/51
+    no shutdown
+interface 1/1/52
+    no shutdown
+interface vlan 2
+    ip address 137.135.128.3/24
+    vrrp 2 address-family ipv4
+        address 137.135.128.1 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 6
+    ip address 192.168.10.252/24
+    vrrp 6 address-family ipv4
+        address 192.168.10.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 7
+    ip address 172.10.7.250/22
+    vrrp 7 address-family ipv4
+        address 172.10.7.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 13
+    ip address 172.10.11.250/22
+    vrrp 13 address-family ipv4
+        address 172.10.11.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 20
+interface vlan 80
+    ip address 172.20.1.252/23
+    vrrp 80 address-family ipv4
+        address 172.20.1.254 primary
+        no shutdown
+        exit
+interface vlan 81
+    ip address 172.20.7.252/22
+    vrrp 81 address-family ipv4
+        address 172.20.7.254 primary
+        no shutdown
+        exit
+interface vlan 82
+    ip address 172.20.8.252/24
+    vrrp 82 address-family ipv4
+        address 172.20.8.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 105
+    ip address 10.170.144.108/28
+    vrrp 105 address-family ipv4
+        address 10.170.144.110 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 106
+    ip address 10.170.144.124/28
+    vrrp 106 address-family ipv4
+        address 10.170.144.126 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 111
+    ip address 10.170.144.12/28
+    vrrp 111 address-family ipv4
+        address 10.170.144.14 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 112
+    ip address 10.170.144.28/28
+    vrrp 112 address-family ipv4
+        address 10.170.144.30 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 113
+    ip address 10.170.144.44/28
+    vrrp 113 address-family ipv4
+        address 10.170.144.46 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 119
+    ip address 10.170.144.252/25
+    vrrp 119 address-family ipv4
+        address 10.170.144.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 121
+    ip address 10.170.145.28/27
+    vrrp 121 address-family ipv4
+        address 10.170.145.30 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 122
+    ip address 10.170.145.60/27
+    vrrp 122 address-family ipv4
+        address 10.170.145.62 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 123
+    ip address 10.170.145.92/27
+    vrrp 123 address-family ipv4
+        address 10.170.145.94 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 124
+    ip address 10.170.145.124/27
+    vrrp 124 address-family ipv4
+        address 10.170.145.126 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 141
+    ip address 10.170.153.252/23
+    ip helper-address 10.170.145.15
+    ip helper-address 10.170.145.16
+    vrrp 141 address-family ipv4
+        address 10.170.153.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 143
+    ip address 10.170.156.124/27
+    vrrp 143 address-family ipv4
+        address 10.170.156.126 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 148
+    ip address 10.170.158.251/24
+    ip helper-address 10.170.145.15
+    ip helper-address 10.170.145.16
+    vrrp 148 address-family ipv4
+        address 10.170.158.253 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 149
+    ip address 10.170.156.251/25
+    ip helper-address 10.170.145.15
+    ip helper-address 10.170.145.16
+    vrrp 149 address-family ipv4
+        address 10.170.156.253 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 151
+    ip address 10.170.144.92/27
+    vrrp 151 address-family ipv4
+        address 10.170.144.94 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 152
+    ip address 10.170.149.252/23
+    vrrp 152 address-family ipv4
+        address 10.170.149.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 155
+    ip address 10.170.159.124/25
+    vrrp 155 address-family ipv4
+        address 10.170.159.126 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 159
+    ip address 10.170.159.252/25
+    vrrp 159 address-family ipv4
+        address 10.170.159.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 161
+    ip address 10.170.147.12/28
+    vrrp 161 address-family ipv4
+        address 10.170.147.14 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 162
+    ip address 10.170.150.130/26
+    vrrp 162 address-family ipv4
+        address 10.170.150.129 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 163
+    ip address 10.170.163.252/22
+    ip helper-address 10.170.147.6
+    vrrp 163 address-family ipv4
+        address 10.170.163.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 181
+    ip address 10.170.156.75/28
+    vrrp 181 address-family ipv4
+        address 10.170.156.77 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 189
+    ip address 10.170.147.251/28
+    vrrp 189 address-family ipv4
+        address 10.170.147.253 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 201
+    ip address 10.170.147.28/28
+    vrrp 201 address-family ipv4
+        address 10.170.147.30 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 202
+    ip address 10.170.154.252/24
+    vrrp 202 address-family ipv4
+        address 10.170.154.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 204
+    ip address 10.170.150.66/26
+    vrrp 204 address-family ipv4
+        address 10.170.150.65 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 205
+    ip address 10.170.147.33/28
+    vrrp 205 address-family ipv4
+        address 10.170.147.46 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 206
+    ip address 10.170.150.2/26
+    vrrp 206 address-family ipv4
+        address 10.170.150.1 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 211
+    ip address 10.170.147.60/28
+    vrrp 211 address-family ipv4
+        address 10.170.147.62 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 215
+    ip address 10.170.147.76/28
+    vrrp 215 address-family ipv4
+        address 10.170.147.78 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 221
+    ip address 10.170.147.92/28
+    vrrp 221 address-family ipv4
+        address 10.170.147.94 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 222
+    ip address 10.170.147.129/27
+    vrrp 222 address-family ipv4
+        address 10.170.147.131 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 225
+    ip address 10.170.164.1/28
+    ip igmp enable
+    ip pim-sparse enable
+    vrrp 225 address-family ipv4
+        address 10.170.164.14 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 226
+    ip address 172.20.16.3/20
+    ip igmp enable
+    ip pim-sparse enable
+    vrrp 226 address-family ipv4
+        address 172.20.31.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 227
+    ip address 172.24.16.252/20
+    vrrp 227 address-family ipv4
+        address 172.24.16.254 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 231
+    ip address 10.170.147.124/28
+    vrrp 231 address-family ipv4
+        address 10.170.147.126 primary
+        priority 200
+        no shutdown
+        exit
+interface vlan 400
+    ip address 192.168.100.1/29
+    ip igmp enable
+interface vlan 999
+    ip igmp enable
+interface vlan 2500
+    ip address 90.90.90.1/29
+    ip igmp enable
+    ip pim-sparse enable
+interface vlan 4000
+vsx
+    system-mac 64:6a:52:b5:64:00
+    inter-switch-link lag 256
+    role primary
+    keepalive peer 50.1.1.1 source 50.1.1.2 vrf KEEPALIVE
+    linkup-delay-timer 600
+    vsx-sync aaa acl-log-timer arp-security bfd-global bgp copp-policy dhcp-relay dhcp-server dhcp-snooping dns evpn icmp-tcp lldp loop-protect-global mac-lockout mclag-interfaces nd-snooping neighbor ospf ptp-global qos-global route-map sflow-global snmp ssh stp-global telnet time udp-forwarder vrrp vsx-global
+ip route 0.0.0.0/0 10.170.147.254
+ip route 1.1.1.1/32 10.11.102.193
+ip route 10.170.96.0/28 90.90.90.2
+ip route 10.170.96.16/28 90.90.90.2
+ip route 10.170.96.32/28 90.90.90.2
+ip route 10.170.96.64/27 90.90.90.2
+ip route 10.170.96.96/28 90.90.90.2
+ip route 10.170.96.128/25 90.90.90.2
+ip route 10.170.97.0/27 90.90.90.2
+ip route 10.170.97.32/27 90.90.90.2
+ip route 10.170.97.64/27 90.90.90.2
+ip route 10.170.97.96/27 90.90.90.2
+ip route 10.170.98.0/27 90.90.90.2
+ip route 10.170.98.32/27 90.90.90.2
+ip route 10.170.98.64/27 90.90.90.2
+ip route 10.170.98.96/27 90.90.90.2
+ip route 10.170.99.16/28 90.90.90.2
+ip route 10.170.99.128/28 90.90.90.2
+ip route 10.170.99.160/27 90.90.90.2
+ip route 10.170.99.240/28 90.90.90.2
+ip route 10.170.100.0/23 90.90.90.2
+ip route 10.170.102.0/25 90.90.90.2
+ip route 10.170.104.0/23 90.90.90.2
+ip route 10.170.108.96/27 90.90.90.2
+ip route 10.170.108.128/25 90.90.90.2
+ip route 10.170.110.0/24 90.90.90.2
+ip route 172.16.0.0/22 90.90.90.2
+ip route 172.16.4.0/22 90.90.90.2
+ip route 192.168.40.0/24 10.11.102.193
+!
+!
+!
+!
+!
+router pim
+    enable
+    rp-address 1.1.1.1 239.200.0.0/16
+https-server vrf mgmt
